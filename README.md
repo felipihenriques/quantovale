@@ -96,7 +96,7 @@ BrutoMin = Soma(SubtotalMin(i))
 BrutoMax = Soma(SubtotalMax(i))
 ```
 
-Quando `BrutoMin === BrutoMax`, o sistema apresenta um valor único. Quando `BrutoMin !== BrutoMax` (presenca de itens com faixa de preço), o painel exibe o intervalo estimado (`R$ BrutoMin - R$ BrutoMax`).
+Quando `BrutoMin === BrutoMax`, o sistema apresenta um valor único. Quando `BrutoMin !== BrutoMax` (presença de itens com faixa de preço), o painel exibe o intervalo estimado (`R$ BrutoMin - R$ BrutoMax`).
 
 ### 4.3. Política de Desconto por Vínculos Excluídos
 
